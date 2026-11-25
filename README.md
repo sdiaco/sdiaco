@@ -8,43 +8,27 @@
 
 ### 🧭 About Me
 
-Senior Full Stack Engineer with **5+ years of experience** building
-**serverless and event-driven systems on AWS**.
-
-I focus on backend architecture, cloud-native development, and clean code —
-working across the full stack with a strong emphasis on reliability,
-scalability, and maintainability.
+**Updating**
 
 ---
 
 ### ⚙️ Technical Stack
 
-**Backend**
-`Node.js` · `TypeScript` · `PHP` · `Python` · `Fastify`
-
-**AWS**
-`Lambda` · `EventBridge` · `DynamoDB` · `SQS` · `Step Functions` · `API Gateway` · `...`
-
-**Frontend**
-`React`
-
-**Infrastructure & Tooling**
-`Serverless Framework` · `Docker` · `CI/CD` · `Git`
+**Updating**
 
 ---
 
 ### 🏆 Certifications
 
 - ✅ **AWS Certified Developer – Associate**
-- 📚 **Currently pursuing:** AWS Solutions Architect – Professional
+- 📚 **Currently pursuing:** AWS Certified DevOps Engineer - Professional
 
 ---
 
 ### 🚀 Public Projects
 
-#### [eventbridge-router](https://github.com/sdiaco/eventbridge-router)
-Event-driven message router built on **AWS EventBridge**.
-Content-based routing, DLQ support, event archive & replay, and observability metrics.
+#### [aws-elevate](https://github.com/sdiaco/eventbridge-router)
+A lightweight, serverless alternative to AWS TEAM. Grant temporary elevated AWS permissions via CLI or local UI.
 
 ---
 
