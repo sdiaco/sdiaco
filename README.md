@@ -27,7 +27,7 @@
 
 ### 🚀 Public Projects
 
-#### [aws-elevate](https://github.com/sdiaco/eventbridge-router)
+#### [aws-elevate](https://github.com/sdiaco/aws-elevate)
 A lightweight, serverless alternative to AWS TEAM. Grant temporary elevated AWS permissions via CLI or local UI.
 
 ---
