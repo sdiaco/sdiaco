@@ -32,6 +32,12 @@ A lightweight, serverless alternative to AWS TEAM. Grant temporary elevated AWS 
 
 ---
 
+### ✍️ Writing
+
+- [Least privilege on AWS: elevate for the task, not forever](https://dev.to/diaco/least-privilege-on-aws-elevate-for-the-task-not-forever-33n2): removing an Identity Center assignment doesn't end open sessions, and how to make access end on time.
+
+---
+
 <p align="center">
   <a href="mailto:diacosimone00@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white"></a>
   <a href="https://linkedin.com/in/simonediaco"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin"></a>
