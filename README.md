@@ -8,13 +8,15 @@
 
 ### 🧭 About Me
 
-**Updating**
+AWS architect and full-stack developer in Milan. I design serverless, event-driven systems on AWS and write about IAM, infrastructure and the details that make cloud systems hold up.
 
 ---
 
 ### ⚙️ Technical Stack
 
-**Updating**
+- **AWS:** Lambda, Step Functions, DynamoDB, EventBridge, IAM and IAM Identity Center, CloudFormation
+- **Languages:** TypeScript, Node.js, Python, Go
+- **Practices:** serverless, event-driven architecture, infrastructure as code, least privilege
 
 ---
 
